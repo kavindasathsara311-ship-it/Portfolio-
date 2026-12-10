@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Kavinda Sathsara | IT Undergraduate &amp; Software Developer</title>
+        <meta name="description" content="Portfolio of Kavinda Sathsara — BSc (Hons) IT undergraduate at the University of Kelaniya building full-stack web apps and Flutter mobile software.">
+        <meta name="author" content="Kavinda Sathsara">
+        <meta name="theme-color" content="#050505">
+
+        <!-- Open Graph / Social Meta -->
+        <meta property="og:type" content="website">
+        <meta property="og:title" content="Kavinda Sathsara | Front End &amp; Full-Stack Developer">
+        <meta property="og:description" content="Explore selected GitHub projects, technical skills, and services by Kavinda Sathsara.">
+        <meta property="og:image" content="assets/profile.jpg">
+        <meta property="og:url" content="https://github.com/kavindasathsara311-ship-it">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:title" content="Kavinda Sathsara | Front End &amp; Full-Stack Developer">
+        <meta name="twitter:description" content="Front End &amp; Full-Stack Developer building modern web, mobile, and AI-assisted applications.">
+
+        <link rel="icon" type="image/png" href="assets/logo-mark.png">
+        <link rel="apple-touch-icon" href="assets/logo-mark.png">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;900&display=swap">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+        <link rel="stylesheet" href="styles.css?v=15">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&family=Great+Vibes&display=swap">
+        <link rel="stylesheet" href="about.css">
+    </head>
+    <body>
+        <a href="#main-content" class="skip-link">Skip to main content</a>
+        <div class="bg-mesh" aria-hidden="true"></div>
+
+        <header>
+            <nav class="navBar" aria-label="Primary Navigation">
+                <a href="#home" class="nav-logo" aria-label="MKS — Kavinda Sathsara Home">
+                    <img src="assets/logo-mark.png" alt="MKS logo" width="42" height="42" class="nav-logo-img">
+                </a>
+
+                <div class="nav-links-group" id="nav-menu">
+                    <a href="#about" class="navBarLinks">About</a>
+                    <a href="#skills" class="navBarLinks">Skills</a>
+                    <a href="#projects" class="navBarLinks">Projects</a>
+                    <a href="#services" class="navBarLinks">Services</a>
+                    <a href="#contact" class="navBarLinks">Contact</a>
+                </div>
+
+                <div class="nav-right-actions">
+                    <a href="mailto:kavindasathsara311@gmail.com" class="nav-email-pill">
+                        <span class="nav-email-full">kavindasathsara311@gmail.com</span>
+                        <span class="nav-email-short">Email me</span>
+                    </a>
+                    <button
+                        type="button"
+                        class="nav-menu-btn"
+                        id="nav-menu-btn"
+                        aria-expanded="false"
+                        aria-controls="nav-menu"
+                        aria-label="Toggle navigation menu"
+                    >
+                        <i class="fa fa-bars" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </nav>
+
+            <!-- Mobile-Only Expandable Plus Navigation (Icons Slide Out Left & Right) -->
+            <div class="mobile-dock-wrap" id="mobile-dock-wrap">
+                <nav class="mobile-dock" id="mobile-dock" aria-label="Mobile Navigation">
+                    <svg class="dock-bump" viewBox="0 0 120 20" aria-hidden="true">
+                        <path d="M0,20 C32,20 42,2 60,2 C78,2 88,20 120,20 Z" fill="#1d1e26" />
+                    </svg>
+
+                    <div class="dock-side dock-side-left" aria-hidden="true">
+                        <a href="#home" class="dock-link active" aria-label="Home" title="Home">
+                            <i class="fa fa-home" aria-hidden="true"></i>
+                            <span class="dock-dot" aria-hidden="true"></span>
+                        </a>
+                        <a href="#about" class="dock-link" aria-label="About" title="About">
+                            <i class="fa fa-user" aria-hidden="true"></i>
+                            <span class="dock-dot" aria-hidden="true"></span>
+                        </a>
+                        <a href="#skills" class="dock-link" aria-label="Skills" title="Skills">
+                            <i class="fa fa-cogs" aria-hidden="true"></i>
+                            <span class="dock-dot" aria-hidden="true"></span>
+                        </a>
+                    </div>
+
+                    <button type="button" class="dock-center-btn" id="dock-plus-btn" aria-expanded="false" aria-controls="mobile-dock" aria-label="Toggle navigation icons">
+                        <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true">
+                            <path d="M12 6v12M6 12h12" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" />
+                        </svg>
+                    </button>
+
+                    <div class="dock-side dock-side-right" aria-hidden="true">
+                        <a href="#projects" class="dock-link" aria-label="Projects" title="Projects">
+                            <i class="fa fa-code" aria-hidden="true"></i>
+                            <span class="dock-dot" aria-hidden="true"></span>
+                        </a>
+                        <a href="#services" class="dock-link" aria-label="Services" title="Services">
+                            <i class="fa fa-briefcase" aria-hidden="true"></i>
+                            <span class="dock-dot" aria-hidden="true"></span>
+                        </a>
+                        <a href="#contact" class="dock-link" aria-label="Contact" title="Contact">
+                            <i class="fa fa-envelope" aria-hidden="true"></i>
+                            <span class="dock-dot" aria-hidden="true"></span>
+                        </a>
+                    </div>
+                </nav>
+            </div>
+        </header>
+
+        <main id="main-content">
+            <section id="home">
+                <div class="welcomePage">
+                    <div class="welcomePageInfo reveal active">
+                        <h1 class="name">HI I'm <span><br>Kavinda Sathsara</span></h1>
+                        <p class="about" aria-label="IT Undergraduate &amp; Software Developer"><span class="typewriter-text">IT Undergraduate &amp; Software Developer</span><span class="typewriter-cursor" aria-hidden="true"></span></p>
+                        <p class="hero-summary">
+                            BSc (Hons) Information Technology undergraduate at the University of Kelaniya looking for a technology internship in software development, cybersecurity, embedded systems, or robotics.
+                        </p>
+                        <div class="hero-actions">
+                            <a href="#contact" class="hire-me">Hire Me</a>
+                            <a href="#projects" class="btn-outline">View Projects</a>
+                        </div>
+                        <div class="social-media" aria-label="Social and contact links">
+                            <a href="https://github.com/kavindasathsara311-ship-it" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" title="GitHub">
+                                <i class="fa fa-github" aria-hidden="true"></i>
+                            </a>
+                            <a href="mailto:kavindasathsara311@gmail.com" aria-label="Send email" title="Email">
+                                <i class="fa fa-envelope" aria-hidden="true"></i>
+                            </a>
+                            <a href="tel:+94712873043" aria-label="Call +94 71 287 3043" title="Phone: +94 71 287 3043">
+                                <i class="fa fa-phone" aria-hidden="true"></i>
+                            </a>
+                            <a href="#contact" class="placeholder-link" data-placeholder-label="LinkedIn URL (Kavinda Sathsara)" aria-label="LinkedIn profile" title="LinkedIn: Kavinda Sathsara (add profile URL)">
+                                <i class="fa fa-linkedin" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <img
+                        src="assets/profile.jpg"
+                        alt="Portrait of Kavinda Sathsara"
+                        width="400"
+                        height="400"
+                        fetchpriority="high"
+                        decoding="async"
+                        class="profil-Photo reveal reveal-delay-1 active"
+                    >
+                </div>
+            </section>
+
+            <section id="about" class="info-page about-editorial">
+                <div class="about-editorial-inner">
+                    <div class="about-stage reveal">
+                        <h2 class="about-giant-title" aria-label="About Me">ABOUT <span>ME</span></h2>
+                        <div class="about-portrait-wrap">
+                            <img
+                                src="assets/about-portrait.jpg"
+                                alt="Kavinda Sathsara developer portrait"
+                                width="640"
+                                height="640"
+                                loading="lazy"
+                                decoding="async"
+                                class="about-portrait"
+                            >
+                            <div class="about-portrait-fade" aria-hidden="true"></div>
+                        </div>
+                    </div>
+
+                    <div class="about-copy reveal reveal-delay-1">
+                        <p class="about-signature">Kavinda Sathsara</p>
+                        <p class="about-bio-text">BSc (Hons) Information Technology undergraduate at the Department of Industrial Management, University of Kelaniya (2024 – Present), based in Keppetipola, Sri Lanka.</p>
+                        <p class="about-bio-text">I have hands-on experience building full-stack web applications with React, Node.js, and PostgreSQL, and a mobile app with Flutter through group and individual projects. I am looking for a technology internship in software development, cybersecurity, embedded systems, or robotics.</p>
+                        <div class="about-highlights">
+                            <div class="highlight-pill"><i class="fa fa-laptop" aria-hidden="true"></i> Full-Stack Web (React &amp; Node.js)</div>
+                            <div class="highlight-pill"><i class="fa fa-mobile" aria-hidden="true"></i> Mobile Apps (Flutter &amp; Firebase)</div>
+                            <div class="highlight-pill"><i class="fa fa-graduation-cap" aria-hidden="true"></i> BSc (Hons) IT &middot; Univ. of Kelaniya</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="skills">
+                <h2 class="projectsHead reveal">Technical <span>Skills</span></h2>
+                <p class="section-subtitle reveal">Languages, frameworks, tools, and collaborative strengths from my academic and project work.</p>
+                <div class="skills-grid">
+                    <article class="skill-card reveal reveal-delay-1">
+                        <div class="skill-card-header">
+                            <i class="fa fa-code" aria-hidden="true"></i>
+                            <h3>Languages &amp; Web</h3>
+                        </div>
+                        <ul class="skill-tags">
+                            <li>Java (OOP)</li>
+                            <li>C++</li>
+                            <li>SQL</li>
+                            <li>Python (basics)</li>
+                            <li>HTML5</li>
+                            <li>CSS3</li>
+                            <li>JavaScript</li>
+                            <li>Node.js</li>
+                            <li>Express.js</li>
+                            <li>React</li>
+                        </ul>
+                    </article>
+
+                    <article class="skill-card reveal reveal-delay-2">
+                        <div class="skill-card-header">
+                            <i class="fa fa-database" aria-hidden="true"></i>
+                            <h3>Mobile, Data &amp; Tools</h3>
+                        </div>
+                        <ul class="skill-tags">
+                            <li>Flutter</li>
+                            <li>PostgreSQL</li>
+                            <li>MySQL</li>
+                            <li>Firebase</li>
+                            <li>Git / GitHub</li>
+                            <li>IntelliJ</li>
+                            <li>VS Code</li>
+                            <li>MS Office</li>
+                        </ul>
+                    </article>
+
+                    <article class="skill-card reveal reveal-delay-3">
+                        <div class="skill-card-header">
+                            <i class="fa fa-users" aria-hidden="true"></i>
+                            <h3>Soft Skills &amp; Languages</h3>
+                        </div>
+                        <ul class="skill-tags">
+                            <li>Communication</li>
+                            <li>Teamwork</li>
+                            <li>Leadership</li>
+                            <li>Problem Solving</li>
+                            <li>Critical Thinking</li>
+                            <li>Adaptability</li>
+                            <li>Digital Marketing</li>
+                            <li>English (Professional)</li>
+                            <li>Sinhala (Native)</li>
+                            <li>Tamil (Basic)</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <div id="experience" class="experience-block">
+                    <h2 class="projectsHead experience-title reveal">Education &amp; <span>Certificates</span></h2>
+                    <div class="experience-timeline">
+                        <article class="timeline-item reveal reveal-delay-1">
+                            <span class="timeline-date">2024 – Present</span>
+                            <h3>BSc (Hons) in Information Technology (Reading)</h3>
+                            <p class="timeline-org">Department of Industrial Management &middot; University of Kelaniya</p>
+                            <p>Focusing on software engineering, database systems, cybersecurity fundamentals, embedded systems, and robotics through team and individual builds.</p>
+                        </article>
+
+                        <article class="timeline-item reveal reveal-delay-2">
+                            <span class="timeline-date">Oct 2024 &amp; Feb 2026</span>
+                            <h3>Verified Certificates</h3>
+                            <p class="timeline-org">freeCodeCamp &amp; TryHackMe</p>
+                            <p>Completed <strong>Responsive Web Design</strong> (freeCodeCamp, Oct 2024) and <strong>Pre Security</strong> (TryHackMe, Feb 2026).</p>
+                        </article>
+
+                        <article class="timeline-item reveal reveal-delay-3">
+                            <span class="timeline-date">Ongoing</span>
+                            <h3>Full-Stack &amp; Mobile Project Experience</h3>
+                            <p class="timeline-org">Individual &amp; Group University Builds</p>
+                            <p>Currently building an Import/Export Shipment Tracking System and Learning Management System (React, Node.js, PostgreSQL), alongside prior team work on Aegis Safe Walk (Flutter/Firebase) and Task Management System.</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section id="projects">
+                <h2 class="projectsHead reveal">Selected <span>Projects</span></h2>
+                <p class="section-subtitle reveal">
+                    Featured public repositories from
+                    <a href="https://github.com/kavindasathsara311-ship-it" target="_blank" rel="noopener noreferrer" class="inline-link">@kavindasathsara311-ship-it</a>
+                    and academic team projects.
+                </p>
+                <div class="projects-grid" id="projects-grid" aria-live="polite">
+                    <!-- Populated from projects.json with GitHub sync and local fallback -->
+                </div>
+
+                <div class="cv-projects-wrap reveal">
+                    <h3 class="cv-projects-heading">Academic &amp; <span>Team Projects</span></h3>
+                    <div class="cv-projects-grid">
+                        <article class="cv-card cv-card-featured">
+                            <div class="cv-card-body">
+                                <div class="cv-card-meta">
+                                    <span class="cv-card-num">01</span>
+                                    <span class="cv-status-badge cv-status-active">Ongoing</span>
+                                </div>
+                                <h4 class="cv-card-title">Learning Management System</h4>
+                                <p class="cv-card-desc">Ongoing full-stack learning management web application built with React, Node.js, and PostgreSQL.</p>
+                            </div>
+                            <div class="cv-card-footer">
+                                <div class="project-tags">
+                                    <span class="project-tag">React</span>
+                                    <span class="project-tag">Node.js</span>
+                                    <span class="project-tag">PostgreSQL</span>
+                                </div>
+                                <a href="https://github.com/kavindasathsara311-ship-it/learning-management-system" target="_blank" rel="noopener noreferrer" class="project-link">
+                                    <i class="fa fa-github" aria-hidden="true"></i> GitHub
+                                </a>
+                            </div>
+                        </article>
+
+                        <article class="cv-card">
+                            <div class="cv-card-body">
+                                <div class="cv-card-meta">
+                                    <span class="cv-card-num">02</span>
+                                    <span class="cv-status-badge cv-status-active">Ongoing &middot; Individual</span>
+                                </div>
+                                <h4 class="cv-card-title">Import/Export Shipment Tracking System</h4>
+                                <p class="cv-card-desc">Individual full-stack web application in development for tracking import and export shipments.</p>
+                            </div>
+                            <div class="cv-card-footer">
+                                <div class="project-tags">
+                                    <span class="project-tag">React</span>
+                                    <span class="project-tag">Node.js</span>
+                                    <span class="project-tag">PostgreSQL</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="cv-card">
+                            <div class="cv-card-body">
+                                <div class="cv-card-meta">
+                                    <span class="cv-card-num">03</span>
+                                    <span class="cv-status-badge">Mobile &middot; Group</span>
+                                </div>
+                                <h4 class="cv-card-title">Aegis Safe Walk</h4>
+                                <p class="cv-card-desc">Safe-walking mobile app. Built the notification module (front end and back end) and security features, and worked as a tester.</p>
+                            </div>
+                            <div class="cv-card-footer">
+                                <div class="project-tags">
+                                    <span class="project-tag">Flutter</span>
+                                    <span class="project-tag">Firebase</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="cv-card">
+                            <div class="cv-card-body">
+                                <div class="cv-card-meta">
+                                    <span class="cv-card-num">04</span>
+                                    <span class="cv-status-badge">Group Project</span>
+                                </div>
+                                <h4 class="cv-card-title">Task Management System</h4>
+                                <p class="cv-card-desc">Team task tracking web app. Built the notification and task management modules across front end and back end.</p>
+                            </div>
+                            <div class="cv-card-footer">
+                                <div class="project-tags">
+                                    <span class="project-tag">React</span>
+                                    <span class="project-tag">Node.js</span>
+                                    <span class="project-tag">Express.js</span>
+                                    <span class="project-tag">PostgreSQL</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="cv-card">
+                            <div class="cv-card-body">
+                                <div class="cv-card-meta">
+                                    <span class="cv-card-num">05</span>
+                                    <span class="cv-status-badge">Group Project</span>
+                                </div>
+                                <h4 class="cv-card-title">Tourism Management &amp; Booking System</h4>
+                                <p class="cv-card-desc">Tourism management and booking software project where I worked as the front-end UI developer.</p>
+                            </div>
+                            <div class="cv-card-footer">
+                                <div class="project-tags">
+                                    <span class="project-tag">Java</span>
+                                    <span class="project-tag">OOP</span>
+                                    <span class="project-tag">MySQL</span>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section id="services">
+                <h2 class="projectsHead reveal">My <span>Services</span></h2>
+                <p class="section-subtitle reveal">How I can help bring your next digital product to life.</p>
+                <div class="services-section">
+                    <article class="services-card reveal reveal-delay-1">
+                        <i class="fa fa-code" aria-hidden="true"></i>
+                        <h3 class="services-card-title">Web Development</h3>
+                        <p>Building responsive, fast, and secure websites and full-stack web apps tailored to your needs.</p>
+                    </article>
+                    <article class="services-card reveal reveal-delay-2">
+                        <i class="fa fa-paint-brush" aria-hidden="true"></i>
+                        <h3 class="services-card-title">UI/UX Design</h3>
+                        <p>Crafting intuitive and visually refined interfaces with smooth interactions for the best user experience.</p>
+                    </article>
+                    <article class="services-card reveal reveal-delay-3">
+                        <i class="fa fa-mobile" aria-hidden="true"></i>
+                        <h3 class="services-card-title">App Design &amp; Mobile</h3>
+                        <p>Designing and developing modern cross-platform mobile applications with Flutter and React Native.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section id="contact" class="contact-section">
+                <div class="contact reveal">
+                    <div class="contact-intro">
+                        <h2 class="projectsHead">Get In <span>Touch</span></h2>
+                        <div class="contact-quick-links">
+                            <a href="mailto:kavindasathsara311@gmail.com" class="contact-icon-btn" aria-label="Email: kavindasathsara311@gmail.com" data-tooltip="kavindasathsara311@gmail.com">
+                                <i class="fa fa-envelope" aria-hidden="true"></i>
+                            </a>
+                            <a href="tel:+94712873043" class="contact-icon-btn" aria-label="Phone: +94 71 287 3043" data-tooltip="+94 71 287 3043">
+                                <i class="fa fa-phone" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://github.com/kavindasathsara311-ship-it" target="_blank" rel="noopener noreferrer" class="contact-icon-btn" aria-label="GitHub: github.com/kavindasathsara311-ship-it" data-tooltip="github.com/kavindasathsara311-ship-it">
+                                <i class="fa fa-github" aria-hidden="true"></i>
+                            </a>
+                            <button type="button" class="contact-icon-btn" aria-label="Location: Palugama, Keppetipola, Sri Lanka" data-tooltip="Palugama, Keppetipola, Sri Lanka">
+                                <i class="fa fa-map-marker" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <fieldset class="contact-form">
+                        <legend class="legend-text">Contact Me</legend>
+                        <form id="contact-form" class="contact-form-structure" novalidate>
+                            <div class="input-group">
+                                <div class="field-wrap">
+                                    <label for="contact-name" class="sr-only">Your Name</label>
+                                    <input id="contact-name" name="name" type="text" placeholder="Your Name" class="input-field Name" required autocomplete="name">
+                                </div>
+                                <div class="field-wrap">
+                                    <label for="contact-email" class="sr-only">Your Email</label>
+                                    <input id="contact-email" name="email" type="email" placeholder="Your Email" class="input-field Email" required autocomplete="email">
+                                </div>
+                            </div>
+                            <div class="field-wrap">
+                                <label for="contact-subject" class="sr-only">Subject</label>
+                                <input id="contact-subject" name="subject" type="text" placeholder="Subject" class="input-field" required>
+                            </div>
+                            <div class="field-wrap">
+                                <label for="contact-message" class="sr-only">Message</label>
+                                <textarea id="contact-message" name="message" cols="30" rows="6" placeholder="Message" class="input-field text-area" required></textarea>
+                            </div>
+                            <button type="submit" class="submit-btn">Send Message</button>
+                            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+                        </form>
+                    </fieldset>
+                </div>
+            </section>
+        </main>
+        <div id="footer-spacer" class="footer-spacer" aria-hidden="true"></div>
+
+        <footer class="footer" id="site-footer">
+            <div class="footer-card" id="footer-card">
+                <div class="footer-top">
+                    <div class="footer-intro">
+                        <p>Kavinda is an IT undergraduate and full-stack software developer.</p>
+                    </div>
+
+                    <div class="footer-col">
+                        <h3 class="footer-col-title">Explore</h3>
+                        <ul class="footer-nav-list">
+                            <li><a href="#about">About</a></li>
+                            <li><a href="#skills">Skills</a></li>
+                            <li><a href="#projects">Projects</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h3 class="footer-col-title">Follow me</h3>
+                        <div class="footer-social-pills">
+                            <a href="https://github.com/kavindasathsara311-ship-it" target="_blank" rel="noopener noreferrer" class="footer-pill">
+                                <i class="fa fa-github" aria-hidden="true"></i>
+                                <span>@kavindasathsara</span>
+                            </a>
+                            <a href="mailto:kavindasathsara311@gmail.com" class="footer-pill">
+                                <i class="fa fa-envelope" aria-hidden="true"></i>
+                                <span>kavindasathsara311</span>
+                            </a>
+                            <a href="tel:+94712873043" class="footer-pill">
+                                <i class="fa fa-phone" aria-hidden="true"></i>
+                                <span>+94 71 287 3043</span>
+                            </a>
+                            <a href="#contact" class="footer-pill placeholder-link" data-placeholder-label="LinkedIn URL (Kavinda Sathsara)">
+                                <i class="fa fa-linkedin" aria-hidden="true"></i>
+                                <span>Kavinda Sathsara</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="footer-cta-col">
+                        <a href="tel:+94712873043" class="footer-cta-item footer-cta-primary">
+                            <div>
+                                <span class="footer-cta-title">Call Kavinda</span>
+                                <span class="footer-cta-sub">Let's work together</span>
+                            </div>
+                            <span class="footer-arrow-badge footer-arrow-accent" aria-hidden="true">&#8599;</span>
+                        </a>
+
+                        <a href="https://github.com/kavindasathsara311-ship-it" target="_blank" rel="noopener noreferrer" class="footer-cta-item">
+                            <div>
+                                <span class="footer-cta-title">Projects &amp; Code</span>
+                                <span class="footer-cta-sub">GitHub repositories</span>
+                            </div>
+                            <span class="footer-arrow-badge" aria-hidden="true">&#8599;</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-wordmark" aria-hidden="true">Kavinda</div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>Copyright &copy; <span id="footer-year">2026</span> Kavinda Sathsara &middot; Palugama, Keppetipola, Sri Lanka</p>
+            </div>
+        </footer>
+
+        <script src="script.js?v=11"></script></script>
+    </body>
+
+</html>
