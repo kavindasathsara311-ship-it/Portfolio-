@@ -331,8 +331,9 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // 7. Contact Form Submission (Formspree when configured, mailto fallback otherwise)
+    // 7. Contact Form Submission (Delivers directly to Gmail via FormSubmit AJAX, with mailto fallback)
     const contactForm = document.getElementById('contact-form');
+    const submitBtn = contactForm ? contactForm.querySelector('.submit-btn') : null;
     if (contactForm && statusEl) {
         contactForm.addEventListener('submit', async (e) => {
             e.preventDefault();
@@ -342,6 +343,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const email = document.getElementById('contact-email').value.trim();
             const subject = document.getElementById('contact-subject').value.trim();
             const message = document.getElementById('contact-message').value.trim();
+            const honey = (document.getElementById('contact-honey')?.value || '').trim();
 
             if (!name || !email || !subject || !message) {
                 statusEl.classList.add('error');
@@ -349,34 +351,55 @@ document.addEventListener('DOMContentLoaded', () => {
                 return;
             }
 
-            const action = contactForm.getAttribute('action') || '';
-            const isMailtoMode = !action || action.includes('[PLACEHOLDER');
-
-            if (isMailtoMode) {
-                const mailtoBody = `Hi Kavinda,\n\n${message}\n\nFrom: ${name} (${email})`;
-                const mailtoUrl = `mailto:kavindasathsara311@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(mailtoBody)}`;
-                statusEl.textContent = 'Opening your email client to send the message directly...';
-                window.location.href = mailtoUrl;
+            if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+                statusEl.classList.add('error');
+                statusEl.textContent = 'Please enter a valid email address.';
                 return;
             }
 
-            statusEl.textContent = 'Sending message...';
+            if (submitBtn) {
+                submitBtn.disabled = true;
+                submitBtn.textContent = 'Sending...';
+            }
+            statusEl.textContent = 'Sending your message...';
+
             try {
-                const response = await fetch(action, {
+                const response = await fetch('https://formsubmit.co/ajax/kavindasathsara311@gmail.com', {
                     method: 'POST',
-                    headers: { 'Accept': 'application/json' },
-                    body: new FormData(contactForm)
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'Accept': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        name,
+                        email,
+                        subject,
+                        message,
+                        _subject: `Portfolio Contact: ${subject}`,
+                        _replyto: email,
+                        _template: 'table',
+                        _captcha: 'false',
+                        _honey: honey
+                    })
                 });
-                if (response.ok) {
-                    statusEl.textContent = 'Thank you! Your message has been sent.';
+
+                const data = await response.json().catch(() => ({}));
+                if (response.ok && (data.success === true || data.success === 'true')) {
+                    statusEl.textContent = 'Thank you! Your message has been sent directly to my Gmail.';
                     contactForm.reset();
                 } else {
-                    statusEl.classList.add('error');
-                    statusEl.textContent = 'Could not send via form. Please email kavindasathsara311@gmail.com directly.';
+                    throw new Error(data.message || 'Submission failed');
                 }
             } catch (_) {
                 statusEl.classList.add('error');
-                statusEl.textContent = 'Network error. Please email kavindasathsara311@gmail.com directly.';
+                statusEl.textContent = 'Could not send right now. Opening your email app as a backup...';
+                const mailtoBody = `Hi Kavinda,\n\n${message}\n\nFrom: ${name} (${email})`;
+                window.location.href = `mailto:kavindasathsara311@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(mailtoBody)}`;
+            } finally {
+                if (submitBtn) {
+                    submitBtn.disabled = false;
+                    submitBtn.textContent = 'Send Message';
+                }
             }
         });
     }
