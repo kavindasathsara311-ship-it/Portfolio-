@@ -30,14 +30,14 @@ const FALLBACK_PROJECTS = [
         homepage: "https://budget-tracker-backend-ten-chi.vercel.app"
     },
     {
-        name: "Exposition-site",
-        title: "Exposition Site",
-        description: "Interactive 3D event and digital magazine showcase built with React, Three.js, Framer Motion, and page-flip views.",
-        language: "HTML",
-        tags: ["React", "Three.js", "Framer Motion", "Tailwind CSS"],
+        name: "Exposition-Web-new",
+        title: "Exposition Web",
+        description: "University-industry engagement platform for IMSSA (University of Kelaniya) featuring Voices of Vision, Career Fair, Industrial Forum, and interactive publication archive.",
+        language: "TypeScript",
+        tags: ["TypeScript", "React", "Tailwind CSS", "Framer Motion"],
         stars: 0,
-        url: "https://github.com/kavindasathsara311-ship-it/Exposition-site",
-        homepage: "https://exposition-site-lovat.vercel.app"
+        url: "https://github.com/poru-03/Exposition-Web-new",
+        homepage: "https://exposition-web-new.vercel.app"
     },
     {
         name: "QuickBite",
@@ -47,16 +47,6 @@ const FALLBACK_PROJECTS = [
         tags: ["Dart", "Flutter", "Mobile MVP"],
         stars: 0,
         url: "https://github.com/kavindasathsara311-ship-it/QuickBite",
-        homepage: null
-    },
-    {
-        name: "EventHub-",
-        title: "EventHub",
-        description: "Cross-platform event discovery and ticket booking app powered by React Native, Expo, and Firebase Cloud Firestore.",
-        language: "JavaScript",
-        tags: ["JavaScript", "React Native", "Expo", "Firebase"],
-        stars: 0,
-        url: "https://github.com/kavindasathsara311-ship-it/EventHub-",
         homepage: null
     }
 ];
